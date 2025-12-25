@@ -1,0 +1,151 @@
+/* رێکخستنا گشتی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans Arabic', sans-serif !important;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    direction: rtl;
+    overflow-x: hidden;
+}
+
+/* هێدەر */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8%;
+    background-color: rgba(26, 26, 26, 0.95);
+    border-bottom: 2px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-img {
+    height: 50px;
+    margin-left: 15px;
+    filter: brightness(0) saturate(100%) invert(84%) sepia(35%) font-weight: bold;
+    filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.5));
+}
+
+.logo-text {
+    color: #d4af37;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-text span { color: #fff; }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-right: 20px; }
+nav ul li a { text-decoration: none; color: #fff; font-weight: bold; transition: 0.3s; }
+nav ul li a:hover { color: #d4af37; }
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 { font-size: 50px; color: #d4af37; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+.hero p { font-size: 22px; margin: 20px 0 40px; color: #eee; }
+
+/* دوگمەکان */
+.btn-gold {
+    background: linear-gradient(45deg, #d4af37, #f2d06b);
+    color: #000;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    transition: 0.3s;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: #fff;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp img { width: 20px; margin-left: 10px; }
+
+.btn-gold:hover, .btn-whatsapp:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+/* بەشی مولکان */
+.properties { padding: 80px 8%; background-color: #0b0b0b; }
+.section-title { text-align: center; color: #d4af37; margin-bottom: 50px; font-size: 35px; }
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.card img { width: 100%; height: 230px; object-fit: cover; }
+
+.card-info { padding: 25px; text-align: center; }
+.card-info h3 { color: #d4af37; margin-bottom: 10px; }
+.btn-card {
+    display: block;
+    background: #d4af37;
+    color: #000;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer { text-align: center; padding: 40px; background: #000; color: #555; border-top: 1px solid #222; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 28px; /* بچووککردنەوەی ناونیشانەکە لە مۆبایل */
+    }
+    .cta-buttons {
+        display: flex;
+        flex-direction: column; /* دوگمەکان دەبنە یەک لەسەر یەک */
+    }
+    .btn-whatsapp {
+        margin-right: 0;
+        margin-top: 10px;
+    }
+}
